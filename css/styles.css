@@ -19,7 +19,8 @@ li,
 aside,
 footer,
 nav,
-section {
+section,
+form {
   margin: 0;
   padding: 0;
   border: 0;
@@ -138,6 +139,34 @@ main li:hover {
 
 ul {
   list-style-type: none;
+}
+
+.contact-form {
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+  height: 300px;
+  width: 500px;
+  margin: auto;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-weight: 400;
+  font-size: 20px;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.form-group input {
+  font-family: inherit;
+  font-size: 20px;
+  padding: 6px;
+  box-sizing: border-box;
 }
 
 footer {
