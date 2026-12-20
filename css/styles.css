@@ -35,20 +35,11 @@ body {
   background-color: #d0aec0;
 }
 
-/* Target the class directly wherever it appears */
-.elsie-black {
-  font-family: "Elsie", serif;
-  font-weight: 900;
-  font-style: normal;
-}
-
 h1,
 h2,
 nav,
 footer {
-  font-family: "Elsie", serif;
-  font-weight: 900;
-  font-style: normal;
+  font-family: "Faculty Glyphic", sans-serif;
 }
 
 h2 {
@@ -146,7 +137,7 @@ ul {
   font-weight: 400;
   font-style: normal;
   font-size: 16px;
-  height: 300px;
+  min-height: 300px;
   width: 500px;
   margin: auto;
 }
