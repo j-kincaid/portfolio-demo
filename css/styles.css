@@ -104,20 +104,16 @@ nav a {
 }
 
 .hero-text h1 {
-  font-size: 5em;
+  font-size: 3.5em;
 }
 
-.hero-text h2 {
-  font-size: 3em;
+h2 {
+  font-size: 2.5em;
 }
 
 .drinks {
   background-color: #c9a7ba;
   padding-bottom: 60px;
-}
-
-.drinks h2 {
-  font-size: 4em;
 }
 
 .drinks li {
