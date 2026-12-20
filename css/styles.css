@@ -32,7 +32,7 @@ body {
   font-family: "Nunito", sans-serif;
   font-weight: 400;
   font-style: normal;
-  background-color: #d0aec0;
+  background-color: #d0aec0; /* BODY BACKGROUND COLOR */
 }
 
 h1,
@@ -49,14 +49,6 @@ h2 {
 
 h3 {
   font-size: 2em;
-  color: #750c4f;
-}
-
-body {
-  font-family: "Nunito", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-  background-color: #d0aec0;
 }
 
 p {
@@ -64,7 +56,7 @@ p {
 }
 nav,
 footer {
-  background-color: #8b1362;
+  background-color: #8b1362; /* NAV, FOOTER BACKGROUND COLOR */
 }
 
 .navbar ul {
