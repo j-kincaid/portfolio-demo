@@ -1,12 +1,9 @@
-/* Accessible palette 1 
-  background-color: #F7F1F4;  BODY BACKGROUND COLOR 
-  color: #261420; BODY TEXT
+/* 2023 palette pastels
+    background-color: #f2dcf2; BODY BACKGROUND COLOR 
 
-  background-color: #8b1362; NAVIGATION, FOOTER BACKGROUND COLOR 
-  color: #FDF9FB; NAVIGATION, FOOTER TEXT
+    background-color: #8dbfa1; NAVIGATION, FOOTER BACKGROUND COLOR 
 
-
-  background-color: #A65C85; DRINKS BACKGROUND COLOR ON MENU PAGE
+    background-color: #cc8ecc; DRINKS BACKGROUND COLOR ON MENU PAGE
 
 */
 
@@ -43,7 +40,7 @@ body {
   font-family: "Nunito", sans-serif;
   font-weight: 400;
   font-style: normal;
-  background-color: #f7f1f4; /* BODY BACKGROUND COLOR */
+  background-color: #f2dcf2; /* BODY BACKGROUND COLOR */
   color: #261420; /* BODY TEXT COLOR */
 }
 
@@ -52,7 +49,7 @@ h2,
 nav,
 footer {
   font-family: "Faculty Glyphic", sans-serif;
-  background-color: #8b1362;
+  background-color: #8dbfa1;
   color: #fdf9fb;
 }
 
@@ -64,13 +61,14 @@ h3 {
   font-size: 2em;
 }
 
+h1,
+h2,
+h3 {
+  color: #1d1395;
+}
+
 p {
   font-size: 1.75em;
-}
-nav,
-footer {
-  background-color: #8b1362; /* NAV, FOOTER BACKGROUND COLOR */
-  color: #fdf9fb; /* NAV, FOOTER TEXT COLOR */
 }
 
 .navbar ul {
@@ -79,7 +77,7 @@ footer {
   grid-gap: 10px;
   justify-content: right;
   justify-items: center;
-  background-color: #8b1362;
+  background-color: #8dbfa1;
   font-size: 1.5em;
   padding-right: 20px;
 }
@@ -111,8 +109,12 @@ nav a {
   font-size: 3em;
 }
 
+main li :hover {
+  background-color: #deb6de;
+}
+
 .drinks {
-  background-color: #c9a7ba;
+  background-color: #cc8ecc;
   padding-bottom: 60px;
 }
 
