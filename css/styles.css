@@ -6,8 +6,8 @@
   color: #FDF9FB; NAVIGATION, FOOTER TEXT
 
 
-  background-color: #A65C85; DRINKS BACKGROUND COLOR ON MENU PAGE
-
+  background-color: #7A2E5C; DRINKS BACKGROUND COLOR ON MENU PAGE
+ color: 
 */
 
 img {
@@ -112,7 +112,7 @@ h2 {
 }
 
 .drinks {
-  background-color: #c9a7ba;
+  background-color: #dec4d4;
   padding-bottom: 60px;
 }
 
